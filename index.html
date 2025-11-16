@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Elena Espin Pelagallo">
+    <meta name="description" content="Portafolio web personal">
+    <link rel="shortcut icon" href="LOGO.png" type="image/x-icon"/>    <!--icono de la pagina -->
+    <title>Portafolio de Elena</title>  <!--titulo de la pagina-->
+</head>
+
+<body>
+
+    <!--ENCABEZADO-->
+    <header>
+        <h1>Elena Eloisa Espin Pelagallo</h1>
+        <p>Estudiante en Sistemas de Información | Amante del anime</p>
+
+        <!-- Foto personal -->
+        <img src="YO.jpg" alt="Foto de Elena Espin" width="200">
+    </header>
+
+    <!--NAVEGACIÓN-->
+    <nav>
+        <h2>Menú de navegación</h2>
+        <ul>
+            <li><a href="#sobremi">Sobre mí</a></li>
+            <li><a href="#intereses">Intereses</a></li>
+            <li><a href="#habilidades">Habilidades</a></li>
+            <li><a href="#multimedia">Multimedia</a></li>
+            <li><a href="#formulario">Formulario</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!--SOBRE MÍ-->
+        <section id="sobremi">
+            <h2>Sobre mí</h2>
+            <p>
+                Hola, soy <strong>Elena Espin Pelagallo</strong>.  
+                Soy una estudiante de <mark>Sistemas de Información en la UTB</mark>.  
+                Amo el color negro, los vestidos y perderme en la música de <em>LP, Arctic Monkeys y BTS.</em> 
+                Avanzo a mi propio ritmo, pero siempre llego a donde me propongo.  
+                
+            </p>
+        </section>
+
+        <!--LISTA DE INTERESES-->
+        <section id="intereses">
+            <h2>Mis intereses</h2>
+            <ul>
+                <li>Escuchar música y cantar</li>
+                <li>Aprender cosas nuevas sobre maquillaje</li>
+                <li>Descubrir nuevos animes y leer</li>
+                <li>Obtener mi titulo universitario</li>
+            </ul>
+        </section>
+
+        <!--TABLA DE HABILIDADES-->
+        <section id="habilidades">
+            <h2>Tabla de habilidades</h2>
+
+            <table border="2">
+                <thead>
+                    <tr>
+                        <th>Habilidad</th>
+                        <th>Nivel</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr><td>Maquillaje</td><td>Intermedio</td></tr>
+                    <tr><td>Organización</td><td>Basico</td></tr>
+                    <tr><td>Cantar</td><td>Intermedio</td></tr>
+                    <tr><td>Cocinar</td><td>Intermedio</td></tr>
+                </tbody>
+
+                <tfoot>
+                    <tr><td>Total de habilidades</td><td>4</td></tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <!--MULTIMEDIA-->
+        <section id="multimedia">
+            <h2>Mi presentación en audio</h2>
+
+            <!-- audio de presentacion -->
+            <audio controls>
+                <source src="AUDIO.mp3" type="audio/mp3">
+            </audio>
+        </section>
+
+        <!--FORMULARIO-->
+        <section id="form">
+            <h2>Formulario</h2>
+
+            <form action="/registro" method="post">
+
+                <!-- Nombre -->
+                <label for="nombre"><strong>Nombre:</strong></label><br>
+                <input type="text" id="nombre" name="nombre" required><br><br>
+
+                <!-- Correo -->
+                <label for="correo"><strong>Correo:</strong></label><br>
+                <input type="email" id="correo" name="correo" required><br><br>
+
+                <!-- Edad -->
+                <label for="edad"><strong>Edad:</strong></label><br>
+                <input type="number" id="edad" name="edad" min="17" required><br><br>
+
+                <!-- Género -->
+                <p><strong>Género:</strong></p>
+                <input type="radio" name="genero" value="Femenino"> Femenino <br>
+                <input type="radio" name="genero" value="Masculino"> Masculino <br>
+                <input type="radio" name="genero" value="Otro"> Otro <br><br>
+
+                <!-- Intereses -->
+                <p><strong>Intereses:</strong></p>
+                <input type="checkbox" name="int1" value="Diseño"> Diseño digital <br>
+                <input type="checkbox" name="int2" value="IA">Cocina <br>
+                <input type="checkbox" name="int3" value="Música"> Música <br>
+                <input type="checkbox" name="int4" value="Presentaciones"> Salud<br><br>
+
+                <!-- Comentarios -->
+                <label><strong>Comentarios:</strong></label><br>
+                <textarea cols="40" rows="8" required></textarea><br><br>
+
+                <input type="button" value="Enviar">    <!-- boton enviar para enviar los datos-->
+            </form>
+        </section>
+
+    </main>
+
+    <!--Pie de pagina-->
+    <footer>
+         <cite class="author">Elena Espin</cite><br>    <!--autor -->
+        <!-- Enlaces a redes sociales -->
+        <a href="https://www.instagram.com/when_when_whne_whne?igsh=bThhN2hhend0ejJn" target="_blank">Instagram</a><br>
+        <a href="https://www.facebook.com/share/185qNX27rK/" target="_blank">Facebook</a><br>
+       <a href="https://mail.google.com/mail/?view=cm&fs=1&to=elenaespin2006@gmail.com" target="_blank">Correo</a><br>
+        © 2025. Todos los derechos reservados
+    </footer>
+
+</body>
+
+</html>
